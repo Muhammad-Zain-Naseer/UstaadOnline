@@ -1,0 +1,111 @@
+@tailwind base;
+
+
+
+
+
+.student-sidebar {
+  
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background: white;
+  
+  color: black;
+  
+  padding: 80px 20px;
+  flex-direction: column;
+  
+  align-items: center;
+  
+  justify-content: center;
+  
+  text-align: center;
+  
+  font-size: 21.5px;
+  
+  z-index: 20;
+  
+}
+
+.student-sidebar-title {
+    color: #0000E7;
+    
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+    line-height: 3;
+    
+    font-size: 32.25px;
+    
+    font-weight: bold;
+    
+    text-align: center;
+    
+}
+
+.student-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.student-sidebar ul li {
+  margin-bottom: 10px;
+}
+
+.student-sidebar ul li a {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 2.5;
+  
+  flex-direction: column;
+  
+  align-items: center;
+  
+  justify-content: center;
+  
+  text-align: center;
+  
+  
+}
+
+.bg-blue-200 {
+    background-color: #bfdbfe !important;
+    
+    font-weight: 500;
+    
+    display: inline-flex;
+    
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    
+    width: auto;
+    
+    padding: 12px 16px; 
+    
+    border-radius: 8px;
+    
+    color: #1d60c5 !important;
+    
+  }
+
+
+.hover\:bg-blue-100:hover , .focus\:bg-blue-100:focus {
+    padding: 16px 20px;
+    
+    font-size: 20px;
+    
+    background-color: #dbeafe !important;
+    
+    border-radius: 10px;
+    color: #1d60c5 !important;
+    
+}
+
+
+
+

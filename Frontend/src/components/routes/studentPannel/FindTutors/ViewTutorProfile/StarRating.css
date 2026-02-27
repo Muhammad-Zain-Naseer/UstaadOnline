@@ -1,0 +1,370 @@
+
+.tutor-prof-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background-color: #f5f7fa;
+}
+
+.tutor-prof-back-link {
+  display: inline-flex;
+  align-items: center;
+  color: #0066ff;
+  text-decoration: none;
+  margin-bottom: 25px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.tutor-prof-back-link:hover {
+  color: #0044cc;
+  text-decoration: underline;
+}
+
+.tutor-prof-back-link svg {
+  margin-right: 8px;
+}
+
+.tutor-prof-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+
+.tutor-prof-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.tutor-prof-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tutor-prof-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 280px;
+}
+
+.tutor-prof-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-right: 25px;
+  overflow: hidden;
+  background-color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tutor-prof-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tutor-prof-avatar-placeholder {
+  font-size: 48px;
+  color: #666;
+  font-weight: bold;
+}
+
+.tutor-prof-details {
+  flex: 1;
+}
+
+.tutor-prof-name {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.tutor-prof-rating-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.tutor-prof-review-count {
+  margin-left: 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+.tutor-prof-detail {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 16px;
+}
+
+.tutor-prof-detail-icon {
+  color: #0066ff;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.tutor-prof-book-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  background-color: #0ac453;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  text-decoration: none;
+}
+
+.tutor-prof-book-button:hover {
+  background-color: #089e43;
+  transform: translateY(-2px);
+}
+
+.tutor-prof-book-button:active {
+  transform: translateY(0);
+}
+
+.tutor-prof-btn-icon {
+  margin-right: 8px;
+}
+
+
+.tutor-prof-section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.tutor-prof-section-content {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+.tutor-prof-qualifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tutor-prof-qualification-item {
+  display: flex;
+  align-items: center;
+  color: #444;
+  font-size: 16px;
+}
+
+.tutor-prof-qualification-icon {
+  color: #0066ff;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+
+.tutor-prof-subjects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tutor-prof-subject-tag {
+  background-color: #e6f0ff;
+  color: #0066ff;
+  border: 1px solid #0066ff;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+
+.tutor-prof-experience-text {
+  line-height: 1.6;
+  color: #444;
+}
+
+
+.tutor-prof-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tutor-prof-review-item {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.tutor-prof-review-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.tutor-prof-review-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tutor-prof-reviewer-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.tutor-prof-review-date {
+  color: #888;
+  font-size: 14px;
+  margin-left: auto;
+}
+
+.tutor-prof-review-content {
+  color: #555;
+  line-height: 1.5;
+}
+
+.tutor-prof-no-reviews, .tutor-prof-no-content {
+  color: #777;
+  font-style: italic;
+}
+
+
+.tutor-prof-loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 0;
+}
+
+.tutor-prof-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(0, 102, 255, 0.1);
+  border-left-color: #0066ff;
+  border-radius: 50%;
+  animation: tutor-prof-spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+@keyframes tutor-prof-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.tutor-prof-error-container, .tutor-prof-not-found-container {
+  text-align: center;
+  padding: 50px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.tutor-prof-error-container h2, .tutor-prof-not-found-container h2 {
+  color: #e74c3c;
+  margin-bottom: 15px;
+}
+
+.tutor-prof-error-container p, .tutor-prof-not-found-container p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+
+.tutor-prof-star-rating {
+  display: flex;
+  align-items: center;
+}
+
+.tutor-prof-star {
+  font-size: 18px;
+  margin-right: 2px;
+}
+
+.tutor-prof-star-filled {
+  color: #ffc107;
+}
+
+.tutor-prof-star-half {
+  color: #ffc107;
+}
+
+.tutor-prof-star-empty {
+  color: #e0e0e0;
+}
+
+.tutor-prof-rating-value {
+  margin-left: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+
+@media (max-width: 768px) {
+  .tutor-prof-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .tutor-prof-book-button {
+    width: 100%;
+    margin-top: 15px;
+  }
+  
+  .tutor-prof-info {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .tutor-prof-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .tutor-prof-avatar {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  
+  .tutor-prof-detail {
+    justify-content: center;
+  }
+  
+  .tutor-prof-review-date {
+    margin-left: 0;
+    width: 100%;
+    text-align: left;
+  }
+}

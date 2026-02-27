@@ -1,0 +1,8 @@
+*node_modules
+*.rar
+*.zip
+.env
+.env.*
+*.env
+.DS_Store
+dist/

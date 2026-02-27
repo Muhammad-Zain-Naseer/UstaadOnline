@@ -1,0 +1,198 @@
+
+  .my-sessions-container {
+    padding: 30px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+  }
+  
+  .my-sessions-heading {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+  }
+  
+  .sessions-subtitle {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 16px;
+  }
+  
+  .sessions-stats {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  
+  .stat-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 18px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .stat-card.pending {
+    border-top: 5px solid #FF9800;
+  }
+  
+  .stat-card.completed {
+    border-top: 5px solid #4CAF50;
+  }
+  
+  .stat-count {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .stat-label {
+    color: #666;
+    font-size: 14px;
+  }
+  
+  .session-section {
+    margin-bottom: 40px;
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .section-title {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: inline-block;
+  }
+  
+  .pending-title {
+    background-color: #FFF3CD;
+    color: #856404;
+  }
+  
+  .completed-title {
+    background-color: #D4EDDA;
+    color: #155724;
+  }
+  
+  .see-all-btn {
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .completed-btn {
+    
+    color: #2E7D32;
+    border: 2px solid #81C784;
+  }
+  
+  .pending-btn {
+    
+    color: #5D4037;
+    border: 2px solid #FFD54F;
+  }
+  
+  .see-all-btn:hover {
+    transform: scale(1.05);
+  }
+  
+  .completed-btn:hover {
+    background-color: #81C784;
+  }
+  
+  .pending-btn:hover {
+    background-color: #FFD54F;
+  }
+  
+  .sessions-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 60px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-bottom: 10px;
+  }
+  
+  .sessions-list::-webkit-scrollbar {
+    height: 6px;
+  }
+  
+  .sessions-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  
+  .sessions-list::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+  }
+  
+  .sessions-list::-webkit-scrollbar-thumb:hover {
+    background: #999;
+  }
+  
+  .empty-state {
+    width: 100%;
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+    grid-column: 1 / -1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .empty-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+  }
+  
+  .book-session-btn {
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .book-session-btn:hover {
+    background-color: #303f9f;
+  }
+  
+  @media (max-width: 768px) {
+    .sessions-stats {
+      flex-direction: column;
+      gap: 15px;
+    }
+    
+    .sessions-list {
+      flex-direction: column;
+    }
+  }

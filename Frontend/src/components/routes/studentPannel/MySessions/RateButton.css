@@ -1,0 +1,24 @@
+
+  .rate-button {
+    background: #f3f0ff; 
+    color: #6a1b9a;
+    padding: 10px 20px;
+    border: 2px solid #6a1b9a;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(106, 27, 154, 0.1);
+  }
+  
+  .rate-button:hover {
+    background: #6a1b9a;
+    color: #fff;
+    transform: translateY(-2px);
+  }
+  

@@ -1,0 +1,225 @@
+.tutors-page-container {
+  width: 100%;
+  padding: 1rem;
+}
+
+.tutors-box {
+  width: 100%;
+  position: relative;
+  padding-top: 150px; 
+}
+
+.tutors-heading {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+  position: absolute;
+  top: 20px;
+  width: 100%;
+}
+
+.tutors-search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 12px 15px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  position: absolute;
+  top: 45px; 
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.tutors-search-bar:focus-within {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+.tutors-search-icon {
+  color: gray;
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.tutors-search-input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+  padding: 8px;
+  color: #333;
+  background: transparent;
+}
+
+.tutors-search-input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.tutors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); 
+  gap: 25px; 
+  max-width: 1200px;
+  margin: 20px auto 0; 
+  padding: 0 15px;
+  justify-items: center;
+}
+
+.tutor-card {
+  background: #fff;
+  padding: 16px; 
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 240px; 
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tutor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tutor-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.tutor-card-subjects {
+  font-size: 0.85rem; 
+  margin-bottom: 1rem;
+  color: #555;
+  flex-grow: 1;
+}
+
+.subjects-label {
+  font-weight: bold;
+}
+
+.tutor-card-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px; 
+  margin-top: auto;
+}
+
+.tutor-card-button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0; 
+  border-radius: 6px;
+  font-size: 14px; 
+  font-weight: normal;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-align: center;
+  height: 50px; 
+}
+
+.tutor-link {
+  flex: 1;
+  display: block;
+  text-decoration: none;
+}
+
+.tutor-profile-button {
+  background: #007bff;
+  color: white;
+  width: 100%;
+}
+
+.tutor-profile-button:hover {
+  background: #0056b3;
+  box-shadow: 0 4px 8px rgba(0, 91, 187, 0.3);
+}
+
+.tutor-booking-button {
+  background: #28a745;
+  color: white;
+  width: 100%;
+}
+
+.tutor-booking-button:hover {
+  background: #218838;
+  box-shadow: 0 4px 8px rgba(33, 136, 56, 0.3);
+}
+
+@media (max-width: 768px) {
+  .tutors-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+  
+  .tutor-card {
+    width: 220px;
+  }
+  
+  .tutor-card-buttons {
+    flex-direction: column;
+  }
+}
+
+.tutor-highlight {
+  background-color: yellow;
+  font-weight: bold;
+  border-radius: 4px;
+  padding: 2px;
+  color: #333;
+}
+
+.tutors-not-found {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  color: #333;
+  grid-column: 1 / -1;
+}
+
+.tutors-loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 150px;
+  color: #333;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+.loading-icon {
+  font-size: 2.5rem;
+  color: #007bff;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+
